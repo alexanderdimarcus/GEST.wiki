@@ -51,6 +51,6 @@ Abaixo estão listadas as funcionalidades planejadas para o desenvolvimento do s
 
 * **Persistência:** JDBC com padrão DAO (Data Access Object).
 
-* **Gerenciamento de Dependências:** Gerenciamento manual de bibliotecas.
+* **Gerenciamento de Dependências:** Maven.
 
 * **Sistema Operacional:** Multiplataforma (Windows/Linux/MacOS) via JVM.
