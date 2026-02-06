@@ -1,11 +1,24 @@
-Bem-vindo ao GEST - Sistema de Gestão de Estoque
+ <picture>
+    <img src="https://i.imgur.com/YXDmsq1.png" alt="GEST Logo">
+  </picture>
 
-O GEST é uma aplicação Desktop desenvolvida em Java para o gerenciamento de estoque de pequenos comércios. O sistema permite o controle total do ciclo de vida de produtos, desde o cadastro de fornecedores e entrada de mercadorias até a venda e baixa automática do estoque. O diferencial do sistema é o suporte a múltiplos tipos de produtos com características específicas (Cosméticos, Eletrônicos e Perecíveis), garantindo que dados como "validade" ou "garantia" sejam tratados corretamente.
+## Introdução
 
-Este projeto nasce como uma evolução de um sistema desenvolvido anteriormente na disciplina de Programação Orientada a Objetos (POO). A motivação principal é transformar o protótipo acadêmico em um software mais robusto, implementando:
+O GEST (Gestão de Estoque) é um sistema desenvolvido com o objetivo de auxiliar no controle e gerenciamento de produtos em estoque de uma pequena empresa. O sistema permite o cadastro, consulta, atualização e remoção de produtos, bem como o registro de entradas e saídas, fornecendo relatórios que auxiliam na tomada de decisões relacionadas ao estoque, como produtos em falta, valor total armazenado e lucro estimado.
 
-* Banco de Dados: Integração com Banco de Dados MySQL para que as informações não sejam perdidas.
+Inicialmente, o GEST foi concebido como um projeto acadêmico na disciplina de Programação Orientada a Objetos (POO), onde seu foco principal foi a modelagem do domínio do problema e a aplicação dos conceitos fundamentais de orientação a objetos, como encapsulamento, herança, polimorfismo e abstração.
 
-* Interface Gráfica: Substituição da interface de linha de comando por uma interface visual amigável (Java Swing).
+<p align="center">
+  <img src="https://i.imgur.com/NyAl882.png"/>
+  <br>
+  <em>Figura 1 – Versão POO</em>
+</p>
 
-* Regras de Negócio: Controle de estoque negativo e alertas de validade.
+
+Na disciplina de Processo de Desenvolvimento de Software (PDS), o sistema passa por um processo de expansão e aprimoramento, deixando de ser apenas uma aplicação conceitual para se tornar um sistema mais completo e próximo de um cenário real. O objetivo nesta nova etapa é desenvolver uma interface gráfica intuitiva para usuários finais, integrar o sistema a um banco de dados, além de aplicar práticas de engenharia de software, como metodologias ágeis, planejamento incremental e boas práticas de projeto.
+
+<p align="center">
+  <img src="..."/>
+  <br>
+  <em>Figura 2 – Versão PDS</em>
+</p>
