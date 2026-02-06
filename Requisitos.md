@@ -1,5 +1,17 @@
 Abaixo estão listadas as funcionalidades planejadas para o desenvolvimento do sistema.
 
+**Planejamento do projeto**
+
+* Criação do repositório no GitHub.
+
+* Definição da linguagem e suas tecnologias.
+
+* Definição final do que vai ser o sistema.
+
+* Escrita e organização das histórias no backlog.
+***
+
+
 
 **Infraestrutura e Acesso**
 
@@ -8,6 +20,8 @@ Abaixo estão listadas as funcionalidades planejadas para o desenvolvimento do s
 * Como administrador, quero uma tela de autenticação para o sistema para garantir a segurança do acesso.
 
 * Como administrador, quero que o sistema registre quem realizou cada alteração.
+
+***
 
 
 **Gestão de Cadastros**
@@ -20,6 +34,7 @@ Abaixo estão listadas as funcionalidades planejadas para o desenvolvimento do s
 
 * Como estoquista, quero uma tela que adapte os campos visíveis.
 
+***
 
 **Operações de Estoque e Vendas**
 
@@ -31,6 +46,7 @@ Abaixo estão listadas as funcionalidades planejadas para o desenvolvimento do s
 
 * Como estoquista, quero lançar a entrada de múltiplos itens de uma só vez.
 
+***
 
 **Relatórios e Inteligência**
 
@@ -40,6 +56,7 @@ Abaixo estão listadas as funcionalidades planejadas para o desenvolvimento do s
 
 * Como gerente, quero exportar a lista de produtos para um arquivo.
 
+***
 
 **Requisitos Não-Funcionais Restrições técnicas e padrões adotados no projeto:**
 
@@ -54,3 +71,4 @@ Abaixo estão listadas as funcionalidades planejadas para o desenvolvimento do s
 * **Gerenciamento de Dependências:** Maven.
 
 * **Sistema Operacional:** Multiplataforma (Windows/Linux/MacOS) via JVM.
+***
