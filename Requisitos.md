@@ -45,9 +45,9 @@ Abaixo estão listadas as funcionalidades planejadas para o desenvolvimento do s
 
 * **Linguagem:** Java.
 
-* **Interface Gráfica (Frontend):** Java Swing.
+* **Interface Gráfica (Frontend):** JavaFX.
 
-* **Banco de Dados:** MySQL.
+* **Banco de Dados:** PostgreSQL.
 
 * **Persistência:** JDBC com padrão DAO (Data Access Object).
 
