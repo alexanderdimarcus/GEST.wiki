@@ -1,5 +1,3 @@
-## Requisitos
-
 Esta seção apresenta os requisitos funcionais e não-funcionais do sistema.
 
 ### Histórias do Projeto
