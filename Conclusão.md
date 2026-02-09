@@ -1,0 +1,1 @@
+O projeto encontra-se na fase inicial (Sprint 1).
