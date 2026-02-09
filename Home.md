@@ -1,6 +1,7 @@
- <picture>
+<picture>
     <img src="https://i.imgur.com/YXDmsq1.png" alt="GEST Logo">
   </picture>
+
 
 ## Introdução
 
@@ -22,3 +23,5 @@ Na disciplina de Processo de Desenvolvimento de Software (PDS), o sistema passa 
   <br>
   <em>Figura 2 – Versão PDS</em>
 </p>
+
+---
