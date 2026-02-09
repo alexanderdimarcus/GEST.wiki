@@ -23,5 +23,3 @@ Na disciplina de Processo de Desenvolvimento de Software (PDS), o sistema passa 
   <br>
   <em>Figura 2 – Versão PDS</em>
 </p>
-
----
