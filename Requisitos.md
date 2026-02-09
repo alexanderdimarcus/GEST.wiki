@@ -86,5 +86,3 @@ O código do sistema deverá ser organizado em camadas, facilitando manutenção
 
 **RNF-09 — Portabilidade**  
 O sistema deverá ser compatível com os sistemas operacionais **Windows** e **Linux**.
-
----
