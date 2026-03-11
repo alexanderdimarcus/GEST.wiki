@@ -1,3 +1,9 @@
+ <picture>
+    <img src="https://i.imgur.com/cQruGU2.png" alt="GEST Logo">
+  </picture>
+
+---
+
 ## Introdução
 
 O GEST (Gestão de ESToque) é um sistema desenvolvido com o objetivo de auxiliar no controle e gerenciamento de produtos em estoque de uma pequena empresa. O sistema permite o cadastro, consulta, atualização e remoção de produtos, bem como o registro de entradas e saídas, fornecendo relatórios que auxiliam na tomada de decisões relacionadas ao estoque, como produtos em falta, valor total armazenado e lucro estimado.
